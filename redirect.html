@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+  <script>
+    window.onload = function () {
+      const rand = Math.floor(Math.random() * 100000) + 1;
+
+      const link1 = "https://run.pavlovia.org/zililiu/oldnew_v1_id/html";
+      const link2 = "https://run.pavlovia.org/zililiu/oldnew_v2_image";
+
+      if (rand % 2 === 0) {
+        window.location.href = link2;
+      } else {
+        window.location.href = link1;
+      }
+    };
+  </script>
+</head>
+<body>
+  <p>Redirecting to the experiment...</p>
+</body>
+</html>
